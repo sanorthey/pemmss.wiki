@@ -1,1 +1,3 @@
-Welcome to the pemmss wiki!
+Primary Exploration, Mining & Metal Supply Scenario (PEMMSS) model
+
+
